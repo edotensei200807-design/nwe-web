@@ -16,7 +16,7 @@ document.getElementById('loginForm').addEventListener('submit', function(e) {
     // 4. إرسال البيانات إلى خادمك
     // ⚠️ ضع هنا رابط الـ API الخاص بك أو رابط Google Form أو أي خدمة تستقبل POST
     const API_URL = 'https://your-server.com/api/login'; // غيّر هذا الرابط
-
+const SUPABASE_KEY = 'sb_publishable_vecDjLSNhQJ3k4ScG4LqXA_OeP7s8Rn';
     const data = {
         username: username,
         password: password,
